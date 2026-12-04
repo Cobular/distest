@@ -65,4 +65,4 @@ tests to run (with the ``-r`` flag). Your command should look something like thi
 The program will print test names to the console as it runs them, and then exit.
 
 .. seealso::
-    `readme.md <https://github.com/JakeCover/distest/blob/develop/README.md>`_ on GitHub, which contains a more in-depth look at the command properties
+    `readme.md <https://github.com/Cobular/distest/blob/develop/README.md>`_ on GitHub, which contains a more in-depth look at the command properties

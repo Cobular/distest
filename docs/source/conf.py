@@ -139,7 +139,7 @@ html_theme = "furo"
 #     "description": "A Testivus for the rest of us!",
 #     "fixed_sidebar": "true",
 #     "github_banner": "true",
-#     "github_user": "JakeCover",
+#     "github_user": "Cobular",
 #     "github_repo": "Distest",
 # }
 
@@ -282,7 +282,7 @@ latex_documents = [
         master_doc,
         "Distest.tex",
         "Distest Documentation",
-        "Jake Cover, Joseph Knight",
+        "Cobular, Joseph Knight",
         "manual",
     )
 ]

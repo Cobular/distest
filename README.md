@@ -1,26 +1,25 @@
-# Distest
-
-[![CodeFactor](https://www.codefactor.io/repository/github/jakecover/distest/badge/)](https://www.codefactor.io/repository/github/jakecover/distest/overview/?style=flat-square)
-[![PyPi Version](https://img.shields.io/pypi/v/distest.svg)](https://pypi.org/project/distest)
-![PyPI - Downloads](https://img.shields.io/pypi/dm/distest)
-[![Discord Server](https://img.shields.io/discord/523301176309972993.svg?label=Discord)](https://discord.gg/Dah7RHH)
-[![Run Tests Matrix](https://github.com/JakeCover/distest/actions/workflows/run_tests_matrix.yml/badge.svg?branch=master)](https://github.com/JakeCover/distest/actions/workflows/run_tests_matrix.yml)
-
-
-A small library used to write automated test for Discord bots.
-
 # NOTICE: This Library is deprecated in favor of https://github.com/CraftSpider/dpytest
 This was a really fun project and I learned so much about Python and good tesing in the process, however I don't have the time to re-write this to the level that it needs to be to really be great, and dpytest literally does tests the way I was planning to with my re-write anyway. I recommend that anyone here goes and checks that out instead!! Thank you all for your contributions and good luck with whatever you're doing!
 
 # \<old readme continues below>
 
-Test framework originally written by [DXsmiley](https://github.com/DXsmiley), update to the rewrite and re-worked UI done by [me](https://github.com/JakeCover), with tons of help from [ALobsterDog](https://github.com/ALobsterDog)
+# Distest
+
+[![PyPi Version](https://img.shields.io/pypi/v/distest.svg)](https://pypi.org/project/distest)
+![PyPI - Downloads](https://img.shields.io/pypi/dm/distest)
+[![Discord Server](https://img.shields.io/discord/523301176309972993.svg?label=Discord)](https://discord.gg/Dah7RHH)
+[![Run Tests Matrix](https://github.com/Cobular/distest/actions/workflows/run_tests_matrix.yml/badge.svg?branch=master)](https://github.com/Cobular/distest/actions/workflows/run_tests_matrix.yml)
+
+
+A small library used to write automated test for Discord bots.
+
+Test framework originally written by [DXsmiley](https://github.com/DXsmiley), update to the rewrite and re-worked UI done by [me](https://github.com/Cobular), with tons of help from [ALobsterDog](https://github.com/ALobsterDog)
 
 Want to see the bots in action? Join us here on [discord](https://discord.gg/Dah7RHH) for help and to see the example bots whenever they are being tested. See you there!
 
 One quick aside about changes and stuff for this project - I am now a full time student, which means that my open time has shot to nearly 0. I still want to keep this working going forwards, because I think it's a very powerful tool, but I want to let everyone know beforehand that my availability for helping out with things will be rather low. Knowing that, if you still want to use this, please do! I will try to fix major issues as soon as they are reported and I have time, but if you make a PR it will be a lot easier on me. Either way, thank you so much for considering using this tool on your project!
 
-Command line stuff works now! We are at 0.2.0, but we will be at 1.0.0 in the not-so-far future once I check more items off the todo list below. Feel free to contribute, more hands is more better! Until we get there though, expect the command line arguments and everything else to be volatile. In addition to the example here, my [main bot](https://github.com/JacobCover/ReplyBot) will be implementing this soon(tm). (this has gone private for reasons, will be back in July-August)
+Command line stuff works now! We are at 0.2.0, but we will be at 1.0.0 in the not-so-far future once I check more items off the todo list below. Feel free to contribute, more hands is more better! Until we get there though, expect the command line arguments and everything else to be volatile.
 
 ## Installation
 
@@ -28,7 +27,7 @@ To use Distest with **your** bot, just install it:
 
 `pip install distest`
 
-This only includes the code to make your own tester, which is how this is meant to be used anyway. See `example_tester.py` for an example tester bot, and my other bto linked above soon(tm) for another more in depth example. 
+This only includes the code to make your own tester, which is how this is meant to be used anyway. See `example_tester.py` for an example tester bot. 
 
 ## Usage
 
